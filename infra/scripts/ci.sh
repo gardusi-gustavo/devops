@@ -7,4 +7,6 @@ cd "$ROOT"
 "$ROOT/infra/scripts/ci/validate-local-issues.sh" --root "$ROOT"
 for f in index.html styles.css app.js; do [[ -s "$f" ]] || { echo "missing $f" >&2; exit 1; }; done
 for f in infra/scripts/*.sh; do bash -n "$f"; done
-echo "dashboard-devops checks ok"
+bash infra/scripts/build.sh "$ROOT"
+test -s dist/index.html
+echo "devops checks ok"

@@ -7,11 +7,11 @@
     "max_file_changes": 4
   },
   "spec": {
-    "summary": "Render repository status and PR counts from database-devops.",
+    "summary": "Render repository status and PR counts from the local data/progress dataset.",
     "expected_outcome": "The page shows all public repositories.",
     "acceptance_criteria": [
-      "Data is fetched from database-devops",
-      "Empty data is handled"
+      "Data is read from data/progress/",
+      "The dashboard has no external data checkout"
     ]
   },
   "attempts": []

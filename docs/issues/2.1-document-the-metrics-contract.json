@@ -1,7 +1,7 @@
 {
   "rank": "2.1",
   "title": "Document the metrics contract",
-  "context": "The dashboard depends on database-devops.",
+  "context": "The dashboard reads its metrics from the local data/progress dataset.",
   "limits": {
     "max_commits": 5,
     "max_file_changes": 4

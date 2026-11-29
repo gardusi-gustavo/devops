@@ -1,4 +1,4 @@
-# dashboard-devops
+# devops
 
 Static operational dashboard for ecosystem health, workflow status, PR quotas, and backup summaries.
 
