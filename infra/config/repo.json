@@ -163,6 +163,16 @@
         "allow_extensions": [
           ".py"
         ]
+      },
+      "data/": {
+        "allow_extensions": [
+          ".json"
+        ]
+      },
+      "schemas/": {
+        "allow_extensions": [
+          ".json"
+        ]
       }
     },
     "forbid": [
